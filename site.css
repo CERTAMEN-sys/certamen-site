@@ -16,7 +16,7 @@ h2 { font-size: 1.6rem; margin: 2.25rem 0 .5rem; }
 .wordmark { font: 700 clamp(2rem, 9vw, 3.25rem)/1.2 Cinzel, Georgia, serif; letter-spacing: .14em; margin: 1rem -.14em 0 0; }
 .tag { font: 500 1.4rem/1.4 "Cormorant Garamond", Georgia, serif; margin: .25rem 0 0; }
 hr { border: 0; border-top: 1px solid var(--gold); width: 8rem; margin: 2rem auto; }
-.home h1 { font-size: clamp(2.1rem, 8vw, 3rem); }
+.home h1 { font-size: clamp(1.4rem, 7.2vw, 3rem); }
 .home p.lead { text-align: left; }
 .status { font-style: italic; }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--gold); }
